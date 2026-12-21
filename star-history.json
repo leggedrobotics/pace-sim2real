@@ -1,8 +1,8 @@
 {
   "repository": "leggedrobotics/pace-sim2real",
-  "as_of": "2026-12-14",
-  "total_stars": 916,
-  "latest_starred_at": "2026-12-13T10:20:14Z",
+  "as_of": "2026-12-21",
+  "total_stars": 922,
+  "latest_starred_at": "2026-12-17T17:59:11Z",
   "stars": [
     {
       "date": "2025-09-07",
@@ -1234,7 +1234,15 @@
     },
     {
       "date": "2026-12-14",
-      "count": 916
+      "count": 920
+    },
+    {
+      "date": "2026-12-17",
+      "count": 922
+    },
+    {
+      "date": "2026-12-21",
+      "count": 922
     }
   ]
 }
